@@ -13,7 +13,6 @@ function App() {
         setResult(newResult);
     }
 
-
   function minus (e) {
       e.preventDefault();
       const inputVal = inputRef.current.value;
